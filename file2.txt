@@ -1,1 +1,3 @@
 Configuring DB for Paytm
+adding DB user name
+Adding DB pwd
